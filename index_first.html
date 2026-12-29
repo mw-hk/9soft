@@ -1,0 +1,534 @@
+﻿<html>
+<head><meta http-equiv="content-type" content="text/html;charset=Big5">
+        <meta name="keywords" content="app apps &#24037;&#31649;&#29579; 9&#36719; 9soft 9 Soft Technologies 9Soft 9 &#36719; 9&#36719;&#31185;&#25216; mobile ERP MRP Management MIS system software &#31649;&#29702;&#31995;&#32479; &#31649;&#29702;&#36719;&#20214; &#30740;&#21457;&#31649;&#29702; &#20179;&#24211;&#31649;&#29702; &#37319;&#36141;&#31649;&#29702; &#35746;&#21333;&#31649;&#29702; &#29983;&#20135;&#31649;&#29702; &#21697;&#36136;&#31649;&#29702; &#20225;&#19994; &#24037;&#21378; android stock market j2me J2ME app App APP stock STOCK share SHARE calculator" />
+        <meta name="description" content="app APP apps APPS &#24037;&#31649;&#29579; ERP &#24037;&#21378;&#31649;&#29702;&#31995;&#32479; &#30740;&#21457;&#31649;&#29702; &#20179;&#24211;&#31649;&#29702; &#37319;&#36141;&#31649;&#29702; &#35746;&#21333;&#31649;&#29702; &#29983;&#20135;&#31649;&#29702; &#21697;&#36136;&#31649;&#29702;" />
+
+<title>9Soft 9軟科技</title>
+<!--
+<script language="javascript">
+function displa(l,t)
+{
+setting1="toolbar=no,location=no,directories=no,status=no,menubar=no,"+
+"resizable=yes,scrollbars=yes,width=580,height=320,left="+l+",top="+t;
+	mywindow=window.open("mechanical.html","mywindow",setting1);
+setting2="toolbar=no,location=no,directories=no,status=no,menubar=no,"+
+"resizable=yes,scrollbars=yes,width=450,height=500,left=350,top=300";
+	window2=window.open("progs.html","window2",setting2);
+}
+</script>
+<meta http-equiv="refresh" content="10;url=file:///c|/my_code/my_html/meta3.html">
+-->
+<SCRIPT LANGUAGE="JavaScript">
+
+var trailLength = 16; // 
+var path = "logo32.png"; // 
+
+var isIE = false, isNav = false, range = "all.", style = ".style", i, d = 0;
+var topPix = ".pixelTop", leftPix = ".pixelLeft", images, storage;
+if (document.layers) {
+isNav = true, range = "layers.", style = "", topPix = ".top", leftPix = ".left";
+} else if (document.all) {
+isIE = true;
+}
+function initTrail() {
+	images = new Array();
+	for (i = 0; i < parseInt(trailLength); i++) {
+		images[i] = new Image();
+		images[i].src = path;
+	}
+	storage = new Array();
+	for (i = 0; i < images.length*3; i++) {
+		storage[i] = 0;
+	}
+	for (i = 0; i < images.length; i++) { // make divs for IE and layers for Navigator
+	//(isIE) ? document.write('<div id="obj' + i + '" style="position: absolute; z-Index: 100; height: 0; width: 0"><img src="' + images[i].src + '"></div>') : document.write('<layer name="obj' + i + '" width="0" height="0" z-index="100"><img src="' + images[i].src + '"></layer>');
+	
+	if(isNav){
+		document.write('<layer name="obj' + i + '" width="0" height="0" z-index="100"><img src="' + images[i].src + '"></layer>');
+	}else{
+		document.write('<div id="obj' + i + '" style="position: absolute; z-Index: 100; height: 0; width: 0"><img src="' + images[i].src + '"></div>');
+	}
+	}//for
+	trail();
+}//fct
+function trail() {
+for (i = 0; i < images.length; i++) {
+eval("document." + range + "obj" + i + style + topPix + "=" + storage[d]);
+eval("document." + range + "obj" + i + style + leftPix + "=" + storage[d+1]);
+d = d+2;
+}
+for (i = storage.length; i >= 2; i--) {;
+storage[i] = storage[i-2];
+}
+d = 0;
+clearTimeout(timer);
+var timer = setTimeout("trail()", 10);
+}
+function processEvent(e) {
+if (isIE) {
+storage[0] = window.event.y+document.body.scrollTop+10;
+storage[1] = window.event.x+document.body.scrollLeft+10;
+} else {
+storage[0] = e.pageY+12;
+storage[1] = e.pageX+12;
+}
+}
+if (isNav) {
+document.captureEvents(Event.MOUSEMOVE);
+}
+if (isIE || isNav) {
+initTrail();
+document.onmousemove = processEvent;
+}
+
+</script>
+
+<script language="javascript">
+//document.form1.lastmodified.value=window.document.lastModified;
+//<font color=#0000ff size=5><b>9 Soft    9 軟</b> </font>
+</script>
+<style  type="text/css">
+ html {overflow-y: scroll;}
+/*
+#productlist li
+{
+display: inline;
+list-style-type: square;
+padding-left: 100px;
+font-style:italic;
+font-size:40px;
+}*/
+
+.fs28{
+font-size:28px;
+}
+
+.bgyellow{
+background-color:yellow;
+padding:8px
+}
+
+.emptycell{
+padding-left:18px;
+padding-right:18px;
+}
+
+</style>
+</head>
+<body bgcolor=#ffffff link=#00ff00 vlink=#ff11ff alink=#0011ff style="font-size:18px;font-color:blue;"
+ onLoad=''
+>
+<!--<marquee direction=up scrolldelay=300>
+<basefont size=4 color=#0000ff>
+<font size=6 color=#0000ff>--><pre>
+<img src="9soft.gif"><br/>
+<a href="http://www.amazon.com/s/ref=bl_sr_mobile-apps?_encoding=UTF8&field-brandtextbin=9soft&node=2350149011">
+<!--a href="http://www.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Dmobile-apps&field-keywords=9soft"-->
+<!--a href="https://play.google.com/store/search?q=9soft&c=apps"  target="_blank"-->
+<img src="namecard.png"  border="3">
+</a><br/>
+<table border='0'><tr><td class="bgyellow"><a class="fs28" href="9sappstore.html">9s app<br/>手機程序</a></td><td class="emptycell"></td><td  class="bgyellow"><a class="fs28" href="erp.html">ERP<br/>公司系統</a></td><td class="emptycell"></td><!--<td class="bgyellow"><a class="fs28" href="/ListAllMsg">Message留言</a></td>--></tr></table><br/><a name="mobileapp"><div style="color:blue;">
+
+***貴公司可擁有自己的手機程式***
+
+***手機程式名稱就是貴公司名稱***
+
+   手機程式(=網店+手機商店)
+
+我們專為各行各業商店做手機程序
+
+酒樓餐廳手機程序:
+餐廳菜單推廣全在手機中,
+客人可透過手機瀏覽菜式及點菜
+使客人可在家中,在辦公室,在車上點菜
+客人一到,菜已準備好了,可馬上吃.
+餐廳可減少人手去寫單.
+餐廳也不用再印傳單,可在手機做宣傳
+因為餐廳的電話已在手機程序中,
+客人只要按一鍵就可叫外賣.
+外賣生意必定大增.
+
+服飾鞋精品店,買賣店:
+
+可減少存貨,甚至不用存貨,只在客人落單後才進貨.
+
+9軟科技是一家軟件開發商,
+可於全球發佈手機程式.
+
+我們誠意為各界商店做商業手機程式.
+
+手機程式是直接進入人人手機(內在),
+不同於寄存在網頁上(外在)!
+
+手機程式就好像在全球(互聯網+電訊網絡)
+每條高速公路都樹立起一巨型廣告牌,
+沒有限期,永遠存在! 
+
+手機程式就是一個渠道
+給全世界人人可直接接觸貴公司!
+直接向貴公司購買產品! 
+
+適合任何商店:
+精品,服裝,鞋,食品,餐廳,酒家... 
+
+將來手機會成為全世界最主要的交流工具,
+將來家家戶戶智能電視也可安裝手機程式.
+你的店名,產品就進入人人家庭了
+而手機程式就成為人和外界的主要交流界面,
+手機程式無人不用,無處不在. 
+
+
+-----< 好處 >-----
+
+1建造品牌,商譽,提高公司形象,士氣
+
+2當宣傳,做廣告:程式名稱就是貴公司名稱
+
+3永久性: 手機時代快來了,時間值:遲做不如早做
+
+4全球性: 全世界有手機的人都是你的客戶
+
+5全球顧客可經3方式下單:1打電話2發短訊3發電郵
+
+6吸引新客戶群: 新一代勇於嘗試會自動找上門
+
+7方便快捷,隨時隨地可用: 街上/路上/車上/外地
+
+8走在時代尖端,佔領先鋒,領先同行
+
+9讓外國買家自動找到你.
+
+
+-----< Contact us >-----
+-----< 聯絡我們 >-----
+    9 Soft
+    9軟科技
+http://9-soft.appspot.com
+http://9softtech.wix.com/9soft
+<!--
+(請上網查找"9Soft")
+<a href="https://play.google.com/store/search?q=9soft&c=apps"  target="_blank">
+Google Play:</a><br/>
+<a href="https://play.google.com/store/search?q=9soft&c=apps"  target="_blank">
+-->
+<img src="logo48.png"></img> 9 Soft Technologies</a><br/>
+
+sales.9soft@gmail.com
+(了解詳情/安排示範)
+
+-----< 合作步驟 >-----
+1 貴公司提供產品清單,相片,形象資料
+2 我司以此設計
+3 做完程式
+4 貴公司試用
+5 滿意,確認後
+6 我司於全球發佈,
+7 發佈後,人人可下載,7天內貴公司才付款</div>
+
+<div id="intro_eng" style="color:white;background-color:#666666;">
+We make mobile apps for all business,
+such as boutique, restaurant,travel agent,etc.
+
+For restaurant, you will increase a lot of orders from mobile.
+And your customers can order dishes from their mobile 
+while on the way to your restaurant or even at their home.
+When they arrive, food will be done and ready for eating.
+It saves time.
+And the boss can save manpower to take order.
+
+For boutique,clothing shop, shoe-shop, 
+any item of buy&sell shop,
+you don't need keep store,
+only when your client place order 
+through mobile do you make procument.
+
+
+--* start your own business now *--
+Everybody can be a boss.
+We can help you build your own shop! 
+We design|publish app of your shop.
+Permanent! No time limit, No rent!
+Your shop goes into everyone's phone. 
+People all over the world
+can browse/buy your items
+through the app/phone
+by 3 means: dial phone, SMS, Email.
+
+Only on receiving order,
+ you buy goods. No risk.
+
+---we offer publicly affordable app---
+contact our sales team for details:
+  sales.9soft@gmail.com 
+
+---No Risk---
+We work till you are satisfied.
+You pay us only after app published
+</div>
+
+
+<h2>9s app store</h2>
+-----< click to Download >-----<br/>
+-----< 下載手機程序 >-----<br/>
+<div id="downloadmyapps" style="background-color:#dddddd;padding-left:18px">
+
+<a href="app/agecalcbazi32.apk" download>八字五行</a><br/>
+<a href="app/agecalc17.apk" download>AgeCalc:Chinese Year Animal</a><br/>
+
+<a href="app/chim19.apk" download>靈筮:黃大仙廟+車公廟</a><br/>
+<a href="app/lks21.apk" download>靈筮:李公廟(超人)</a><br/>
+
+<a href="app/dice317.apk" download>3 dice</a><br/>
+<a href="app/dice512.apk" download>5 dice</a><br/>
+<a href="app/dielie11.apk" download>Pub Die Game</a><br/>
+<a href="app/dice3tw13.apk" download>3骰寶</a><br/>
+<a href="app/dielietw11.apk" download>步步高升,大話骰</a><br/>
+<a href="app/craps14.apk" download>Craps</a><br/>
+
+<a href="app/pickpairtw10.apk" download>Pair Up card game釣魚</a><br/>
+<a href="app/pickpair15.apk" download>Pair Up card game</a><br/>
+<a href="app/pouchinduptw11.apk" download>包剪捶</a><br/>
+<a href="app/compass15.apk" download>指北針:可選錶面圖</a><br/>
+
+<a href="app/honeyholiday14.apk" download>Honey Holiday Travel</a><br/>
+
+<a href="app/aesop10.apk" download>Aesop 伊索</a><br/>
+<a href="app/bklittleprince13.apk" download>發聲好書:小王子</a><br/>
+<a href="app/bkmonkeyking19.apk" download>發聲好書:西遊記</a><br/>
+<a href="app/bk3guo18.apk" download>發聲好書:三國演義</a><br/>
+<a href="app/bkyefa14.apk" download>發聲好書:岳飛演義</a><br/>
+<a href="app/bk108hero14.apk" download>發聲好書:水滸傳,梁山伯好漢</a><br/>
+<a href="app/flesh10.apk" download>發聲好書:肉蒲團</a><br/>
+
+<a href="app/calorie_demo11.apk" download>Daily Calorie Monitor</a><br/>
+
+<a href="app/snow_noads.apk" download>Screen Saver: Snowing</a><br/>
+<a href="app/bouncingball_noads.apk" download>Screen Saver: Bouncing Balls</a><br/>
+
+<a href="app/btchat16.apk" download>Bluetooth chat: transfer file quickly</a><br/>
+
+</div>
+<hr />
+<div id="downloadmyappspic">
+<a href="app/agecalcbazi32.apk" download>八字五行</a><br/>
+<img src="img/bazi_main1.png"></img><br/>
+<img src="img/bazi_main9.png"></img>
+<hr width=80% />
+<a href="app/chim19.apk" download>靈筮:黃大仙廟+車公廟</a><br/>
+<img src="img/chim_tong_ck.png"></img><br/>
+<img src="img/chim_tong_wts3.png"></img>
+<hr width=80% />
+<a href="app/lks21.apk" download>靈筮:李公廟(超人)</a><br/>
+<img src="img/chim_tong_lks2.png"></img>
+<hr width=80% />
+
+<a href="app/rsstw14.apk" download>News</a><br/>
+<img src="img/logo64.png"></img>
+<hr width=80% />
+
+<a href="app/star15.apk" download>Screen Saver: Flying Stars</a><br/>
+<img src="img/flying_stars.png"></img>
+<hr width=80% />
+
+
+<a href="app/snow_noads.apk" download>Screen Saver: Snowing</a>
+
+<a href="app/bouncingball_noads.apk" download>Screen Saver: Bouncing Balls</a>
+</div>
+<div class="for_developer">
+"9s app store" is an open app store.
+"9s app store" welcomes all other developers to publish their apps from all over the world.
+ 
+for developers,send your apps,title,description,screen shot to sales.9soft@gmail.com.
+ 
+</div>
+<hr>
+
+<!--
+<a href="https://play.google.com/store/search?q=9soft&c=apps">
+download our apps from<br/>
+Google Play:</a><br/>
+<a href="https://play.google.com/store/search?q=9soft&c=apps">
+-->
+<img src="logo48.png"></img> 9 Soft Technologies</a><br/>
+<br/>
+<div style="padding-left:18px;">
+<img src="img/a1.png"><br/>
+<img src="img/a2.png"><br/>
+<img src="img/a3.png"><br/>
+<img src="img/a4.png"><br/>
+<img src="img/a5.png"><br/>
+<img src="img/a6.png"><br/>
+<img src="img/a7.png"><br/>
+<img src="img/a8.png"><br/>
+<img src="img/a9.png"><br/>
+<img src="img/a10.png"><br/>
+<img src="img/a11.png"><br/>
+<img src="img/a12.png"><br/>
+<img src="img/a13.png"><br/>
+<img src="img/a14.png"><br/>
+<img src="img/a15.png"><br/>
+<img src="img/a16.png"><br/>
+<img src="img/a17.png"><br/>
+<img src="img/a18.png"><br/>
+<img src="img/a19.png"><br/>
+<img src="img/a20.png"><br/>
+<img src="img/a21.png"><br/>
+<img src="img/a22.png"><br/>
+<img src="img/a23.png"><br/>
+<hr wide=60% />
+
+Shop Manager: iBoss<br/>
+<img src="iboss1.jpg"><br/>
+<img src="iboss2.jpg"><br/>
+<img src="iboss3.jpg"><br/>
+<hr width=70%>
+
+Accounting app: 9sAC<br/>
+<img src="img/ac1.png"><br/>
+<img src="img/ac2.png"><br/>
+<img src="img/ac3.png"><br/>
+<hr width=70%>
+
+<img src="mp3diy1.png"><br/>
+<hr width=70%>
+
+<img src="handdraw2.png"><br/>
+<img src="handdraw1.png"><br/>
+<hr width=70%>
+
+<img src="cam1.png"><br/>
+<hr width=70%>
+
+<img src="mp3diy1.png"><br/>
+<hr width=70%>
+
+<img src="sg1.png"><br/>
+<img src="sg2.png"><br/>
+<hr width=70%>
+
+<img src="walkmeter1.jpg"><br/>
+<hr width=70%>
+
+<img src="prcwar1.png"><br/>
+<hr width=70%>
+
+<img src="abacus.png"><br/>
+<hr width=70%>
+
+<img src="word.png"><br/>
+<img src="word2.png"><br/>
+<hr width=70%>
+
+<img src="tongc.jpg"><br/>
+<hr width=70%>
+
+<img src="songchi.png"><br/>
+<hr width=70%>
+
+<img src="chart.png"><br/>
+<hr width=70%>
+
+<img src="spktxt0.png"><br/>
+<hr width=70%>
+
+<img src="ratios.png"><br/>
+<hr width=70%>
+
+<img src="Lifeexp.png"><br/>
+<hr width=70%>
+
+<img src="dufu.png"><br/>
+<hr width=70%>
+
+<img src="ruler.png"><br/>
+<hr width=70%>
+
+<img src="lpf.png"><br/>
+<hr width=70%>
+</div>
+<!--
+<menu><li><a href="progs.html" target="_blank" title="C/C++,Java,VB,SQL,Assembly,Script">SW Programming</a> (<font color=#aa0088 size=3><i><b>C/C++,VB,Java,Assembly,SQL,ASP,PHP,Linux/shell</i></b></font>)
+
+<li><a href="assembly.html" target="_blank" title="8051,Z80,8086">Embeded system</a> (<font color=#aa0088 size=3><i><b> PIC </font></i><font size=1>microchip</font>, <i><font color=#aa0088 size=3>3822 </font></i><font size=1>misubishi 740/8bit</font>, <i><font color=#aa0088 size=3>8051, Z80 </i></b></font>)
+
+<li><a href="mechanical.html" target="_blank" title="Plastic injection molding, Tooling design, die casting">Mechanics,Tooling</a> (<font color=#aa0088 size=3><b><i> Pro/E, SolidWorks, SolidEdge, AutoCAD</i> </b></font>)
+
+<li><a href="circuit.html" target="_blank">HW Electronics</a> (<font color=#aa0088 size=3><i><b> OrCAD PSPICE A/D, PowerLogic/PCB, Protel </i></b></font>)
+
+<li>Optical design     (<font color=#aa0088 size=3><i><b> Zemax, TracePro, OSLO </i></b></font>)
+<li>Mobile Device design:     (<font color=#aa0088 size=3><i><b> Palm, PocketPC</i></b></font>)
+</menu> 
+ -->
+-----<News>-----
+*****嚴正抗議*****
+蘋果日報2013年07月26日故意曲解,篡改事實,扭曲報導.
+<img src="appledaily.jpg"><br/>
+*****嚴正抗議*****
+----香港蘋果日報----<br/>
+蘋果日報2013年07月26日故意誤解,扭曲報導,以上我們APP的開發原意.
+以上APP&lt;&lt;李公廟&gt;&gt;,根據我們研發團隊的原意,是推崇李生的行商道德.是向李生致敬的.
+
+祈望香港人學習李超人,盼望香港出多幾個李生
+
+發揚香港的獅子山精神:不怕辛苦,拚命做事,至誠至真,甘願吃虧以幫助別人渡過難關,堅定不移.永遠謀求高峰,永不放棄.<br/>
+
+李生就是這種"香港獅子山精神"的代表人物.
+
+本公司是真正的研發自由的,我們的研發團隊是獨立自主開發所有程式的.不受任何人影響.<br/>
+
+本公司扎根香港,關心香港,熱愛香港,政治上是永遠中立的,本公司沒有任何政治傾向.永遠只支持對香港長遠發展有利的人和事.
+
+本公司絕對全力支持公司旗下的研發團隊的自由創作,及尊重研發團隊的開發原意. 
+
+本公司絕不會要求研發團隊去迎合本公司對某人或某事的見解和立場.
+本公司絕不會嘗試去影響研發團隊的政治取向. 
+本公司絕對歡迎和支持不同政治見解的員工.
+
+<hr width=70%>
+
+-----< Privacy Policy >-----<div style="background-color:yellow;">
+We did NOT, do NOT, will NOT
+ collect any personal data
+ from our users.</div>
+
+-----< 個人私隱權政策 >-----<div style="background-color:yellow;">
+我們絕不會收集用戶任何個人資料!</div>
+
+  <img src="splash_email.png"><br/>
+<!--<img alt="" align="center" src="company_name_3d.png" /><br/>
+border-style: inset;border-width:1px;
+<blink>
+<form name="form1" method=get action="http://www.taconet.com.tw/huido/get1.exe">
+<sup>My # is <font color=#ff0000>153209564</font>.</sup>
+<h6>If you like to send me your #:</h6>
+<input type="text" name="icq" value="Your_E-mail">
+<input type=submit value="Send"> <input type=reset value="Reset">
+<hr>
+                                      <right>Last Modified : <input type="text" name="last"></right>
+</form>
+</blink>
+
+E-mail us: 
+  <a href="mailto:sales.9soft@gmail.com">sales.9soft@gmail.com</a>
+-->
+<!--</marquee>-->
+<br/>
+<h2>Job oppotunity at 9Soft:</h2>
+
+1 Software Engineer
+<br/>
+2 Project Manager (app)
+<br/>
+3 Project Manager (ERP)
+<br/>
+4 Sales Manager
+<br/>
+5 Sales Representives
+<br/>
+6 Marketing Director
+<br/>
+ <a href="mailto:hr.9soft@gmail.com">email CV to 9Soft HR Manager: <br/>hr.9soft@gmail.com</a>
+</pre>
+</body>
+</html>
